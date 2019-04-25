@@ -1,7 +1,6 @@
 # NOVOPlasty - The organelle assembler and heteroplasmy caller
 
 NOVOPlasty is a de novo assembler and heteroplasmy/variance caller for short circular genomes.  
-NOVOPlasty is designed for whole genome Illumina data as input, but can also work with Ion Torrent data.
 
 **Last updates: 24/04/19 version 3.0** 
 - UPDATED CONFIG FILE!                                                                     
