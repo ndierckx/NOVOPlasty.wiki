@@ -10,19 +10,20 @@ The format should be like a standard fasta file (first line: >Id_sequence)
 Be cautious for seed sequences that are similar in both mitochondrial and chloroplast genomes.  
 We observed good results with RUBP sequences as seeds for chloroplast assembly.
 
-### 2. Create configuration file
+## 2. Create configuration file
 
 You can download the example file (config.txt) and adjust the settings to your liking.  
 Every parameter of the configuration file is explained in the file. 
 
 
-### 3. Run NOVOPlasty
+## 3. Run NOVOPlasty
 
 No further installation is necessary:
 
 <code>perl NOVOPlasty3.0.pl -c config.txt</code>
 
-The input reads have to be uncompressed Illumina reads (fastq/fasta files) or gz zipped files.  
+The input reads have to be uncompressed Illumina reads (fastq/fasta files) or gz/bz2 zipped files. 
+There is also an Ion Torrent option, but it does not produce the best results. 
 Either two separate files(forward and reverse) or a merged fastq/fasta file.  
 Multiple libraries as input is not yet supported.
 
