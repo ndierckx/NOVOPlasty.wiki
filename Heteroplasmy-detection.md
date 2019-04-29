@@ -25,4 +25,4 @@ Ideally they should be PCR-free, as recombination during PCR amplification gener
 
 #### 5. Output files
 
-For the different types of output files, we refer to the Output files" section of this wiki.
+For the different types of output files, we refer to the "Output files" section of this wiki.
