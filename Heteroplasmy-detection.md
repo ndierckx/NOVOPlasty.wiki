@@ -26,3 +26,7 @@ Ideally they should be PCR-free, as recombination during PCR amplification gener
 #### 5. Output files
 
 For the different types of output files, we refer to the "Output files" section of this wiki.
+
+#### 6. Circos drawings
+
+For the different types of Circos files, we refer to the "NOVOPlasty Files" section of this wiki.
