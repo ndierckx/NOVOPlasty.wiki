@@ -2,11 +2,7 @@
 
 NOVOPlasty is a de novo assembler and heteroplasmy/variance caller for short circular genomes.  
 
-**Last updates: 24/04/19 version 3.0** 
-- UPDATED CONFIG FILE!                                                                     
-- New heteroplasmy function (can link heteroplasmic mutations by local assembly)
-- New batch function   
-- Small improvements in assembly        
+**Last updates: 29/05/19 version 3.2** 
 
 ## Cite
 
