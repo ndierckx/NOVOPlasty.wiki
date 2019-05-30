@@ -19,3 +19,13 @@ This is an example of a seed file for chloroplast assembly, can be used for most
 These files can be used to include annotation in the Circos figure.                           
 The positions of the genes are based on the human reference mitochondrial genome and will not work for any other sequence.                                                                                  
 If you have the annotation of a different mitochondrial genome, it is possible to adjust these files accordingly.
+
+### 5. Test datasets
+
+#### 5.1 Chloroplast assembly
+
+These folder contains all the files needed to try out a chloroplast assembly of a Oryza sativa dataset
+
+#### 5.2 Mitochondrial assembly
+
+These folder contains all the files needed to try out a mitochondrial assembly of a human dataset
