@@ -1,7 +1,7 @@
-### 1. NOVOPlasty3.0.pl
+### 1. NOVOPlasty3.2.pl
 
 This is the main script to run NOVOPlasty:                             
-<code>perl NOVOPlasty3.0.pl -c config.txt</code>
+<code>perl NOVOPlasty3.2.pl -c config.txt</code>
 
 ### 2. config.txt
 
@@ -19,6 +19,10 @@ This is an example of a seed file for chloroplast assembly, can be used for most
 These files can be used to include annotation in the Circos figure.                           
 The positions of the genes are based on the human reference mitochondrial genome and will not work for any other sequence.                                                                                  
 If you have the annotation of a different mitochondrial genome, it is possible to adjust these files accordingly.
+
+#### 4.2 bands.conf / ideogram.position.conf / ticks.conf
+
+These files are from the Circos program and have to be placed in the /bin folder
 
 ### 5. Test datasets
 
