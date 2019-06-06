@@ -29,4 +29,4 @@ For the different types of output files, we refer to the "Output files" section 
 
 #### 6. Circos drawings
 
-For the different types of Circos files, we refer to the "NOVOPlasty Files" section of this wiki.
+For the different types of Circos files, we refer to the "NOVOPlasty Files" and "Circos drawings" sections of this wiki.
