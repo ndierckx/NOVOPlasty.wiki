@@ -12,6 +12,8 @@ If there are no repetitive regions (control regions of some species), you can us
 
 The <code>filter_read.pl</code> script can be used to speed up the process or to avoid the high memory requirements of large WGS datasets. After assembling the organelle genome (only need a fraction of a large dataset to do this) you can use the assembled reference to filter out all the organelle sequences with this script. Like this you can do the whole process with modest memory requirements.  
 
+<code>perl filter_reads.pl -1 forward_reads.fastq -2 reverse_reads.fastq -ref reference_sequence.fasta -out project_name</code>
+
 #### 3. Minimum minor allele frequency (MAF)
 
 Only potential mutations above this frequency will be detected (Value for the "MAF" option in the config file)
