@@ -3,11 +3,11 @@ Only use heteropalsmy detection when you have enough coverage (>100X)!
 #### 1. Assemble the organelle genome
 
 First assemble the organelle genome with NOVOPlasty but without the heteroplasmy function.
+A close reference genome can also be used. This is useful for Human samples to get the same positions as the reference genome. For non-human samples, it is recommended to first assemble the organelle genome with NOVOPlasty.
 
 #### 2. Prepare the reference sequence
 
 For heteroplasmy detection, you have to use the same sequence as reference AND as seed!
-This sequence should always be from the assembled genome in the previous step.
 If there are no repetitive regions (control regions of some species), you can use the complete sequence, otherwise you should remove these regions.
 
 The <code>filter_read.pl</code> script can be used to speed up the process or to avoid the high memory requirements of large WGS datasets. After assembling the organelle genome (only need a fraction of a large dataset to do this) you can use the assembled reference to filter out all the organelle sequences with this script. Like this you can do the whole process with modest memory requirements.  
