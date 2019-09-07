@@ -21,11 +21,11 @@ When NOVOPlasty is able to circularize one contig, without any additional contig
 
 OR
 
-#### 2b. Merged_contigs_project.txt
+#### 2b1. Merged_contigs_project.txt
 
 When there are multiple contigs, NOVOPlasty will try to combine all contigs in to a complete circular genome, all the different possibilities can be found in this file.
 
-#### 2c. Option_nr_project.txt
+#### 2b2. Option_nr_project.txt
 
 All possible contig combinations will have a seperate fasta file.
 
