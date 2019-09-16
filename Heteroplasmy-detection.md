@@ -1,5 +1,7 @@
 Only use heteropalsmy detection when you have enough coverage (>100X)!
 
+![Sheme](https://user-images.githubusercontent.com/15016981/64979896-00792700-d8b9-11e9-8972-965c2ccf7847.png)
+
 #### 1. Assemble the organelle genome
 
 First assemble the organelle genome with NOVOPlasty but without the heteroplasmy function.
