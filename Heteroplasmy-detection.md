@@ -1,6 +1,9 @@
-Only use heteropalsmy detection when you have enough coverage (>100X)!
-
 ![Sheme](https://user-images.githubusercontent.com/15016981/64979896-00792700-d8b9-11e9-8972-965c2ccf7847.png)
+_Workflow of heteroplasmy detection with NOVOPlasty. For simplicity, the representation of the workflow is limited to unidirectional extension. (A) During consensus calling, all positions with a polymorphism higher than the given minor allele frequency (MAF) are marked for further analysis. (B) Each marked position will be subjected to additional filtering steps, low quality scores and overrepresented reads (as a result of duplications during PCR) will be removed. (C) The remaining polymorphisms will be subjected to an additional assembly step to link to other mutations sites or to exclude NUMT sequences._
+
+<br>
+<br>
+Only use heteropalsmy detection when you have enough coverage (>100X)!
 
 #### 1. Assemble the organelle genome
 
@@ -30,8 +33,14 @@ If your dataset is obtained from PCR-free libraries, you should indicate it with
 Ideally they should be PCR-free, as recombination during PCR amplification generates hybrid sequences, which creates artificial linkages between mutations. If they your libraries were not PCR-free, the heteroplasmy detection will still work well, only linking of variants will be limited to nearby positions. The local assemblies will be shorter and haplotyping will be limited.
 
 #### 5. Output files
+<br>
 
-For the different types of output files, we refer to the "Output files" section of this wiki.
+![SFigure2](https://user-images.githubusercontent.com/15016981/64981060-8f873e80-d8bb-11e9-87db-39e3300aed4c.png)
+_Workflow of heteroplasmy detection with NOVOPlasty. Besides a VCF output, NOVOPlasty will produce a fasta file, containing the local assemblies around each detected SNP. The linkage table is a list of SNPs that were linked to each other during the local assemblies. If desired, a set of Circos files will be outputted to automatically generate Circos figures_
+
+<br>
+
+For more detail of the different types of output files, we refer to the "Output files" section of this wiki.
 
 #### 6. Circos drawings
 
